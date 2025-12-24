@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Professional Question Paper Generator - Create customized exam papers with ease" />
+    <meta name="theme-color" content="#667eea" />
+    <title>Question Paper Generator | Professional Exam Paper Creation</title>
+    
+    <!-- Preload fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100;200;300;400;500;600;700;800;900&family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- KaTeX CSS for LaTeX rendering -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.8/katex.min.css" integrity="sha512-7nTa5CnxbzfQgjQrNmHXB7bxGTUVO/DcYX6rpgt06MkzM0rVXP3EYCv/Ojxg5H0dKbY7llbbYaqgfZjnGOAWGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- KaTeX JS for LaTeX rendering -->
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.8/katex.min.js" integrity="sha512-aoZChv+8imY/U1O7KIHXvO87EOzCuKO0GhFtpD6G2Cyjo/xPeTgdf3/bchB10iB+AojMTDkMHDPLKNxPJVqDcw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
+    <!-- KaTeX Auto-render extension for automatic rendering -->
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.8/contrib/auto-render.min.js" integrity="sha512-iWiuBS5 voices6N9F6KyLkrKhB5AvYua1S9Jp6lwRJUfb6cvNYvSZ8ng/daDNY6HJyWAaQ5RNdPzRX/tUjjVow==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
+    <!-- Premium Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><defs><linearGradient id=%22grad%22 x1=%220%25%22 y1=%220%25%22 x2=%22100%25%22 y2=%22100%25%22><stop offset=%220%25%22 style=%22stop-color:%23667eea%22/><stop offset=%22100%25%22 style=%22stop-color:%23764ba2%22/></linearGradient></defs><rect rx=%2220%22 fill=%22url(%23grad)%22 width=%22100%22 height=%22100%22/><text x=%2250%22 y=%2265%22 font-size=%2250%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22system-ui%22 font-weight=%22700%22>Q</text></svg>">
+    
+    <!-- Custom KaTeX styles for better integration -->
+    <style>
+      /* KaTeX custom styling for dark/light theme compatibility */
+      .katex {
+        font-size: 1.1em !important;
+      }
+      
+      .katex-display {
+        margin: 0.5em 0 !important;
+        overflow-x: auto;
+        overflow-y: hidden;
+      }
+      
+      .latex-content .katex {
+        color: inherit;
+      }
+      
+      /* Ensure proper spacing for inline math */
+      .katex-inline {
+        display: inline;
+      }
+      
+      /* Error styling for failed LaTeX rendering */
+      .latex-error {
+        color: #ef4444;
+        background: rgba(239, 68, 68, 0.1);
+        padding: 2px 6px;
+        border-radius: 4px;
+        font-family: monospace;
+        font-size: 0.9em;
+      }
+      
+      /* Print styles for KaTeX */
+      @media print {
+        .katex {
+          font-size: 1em !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

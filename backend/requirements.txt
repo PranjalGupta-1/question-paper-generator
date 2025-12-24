@@ -1,0 +1,28 @@
+# Django Core
+Django>=4.2,<5.0
+djangorestframework>=3.14.0
+
+# CORS Headers (for frontend communication)
+django-cors-headers>=4.3.0
+
+# Database (PostgreSQL for production, SQLite for dev)
+psycopg2-binary>=2.9.9
+
+# Environment Variables
+python-decouple>=3.8
+
+# Production Server
+gunicorn>=21.2.0
+
+# Static Files
+whitenoise>=6.6.0
+
+# For JSON handling
+orjson>=3.9.0
+
+# Development Tools (optional)
+django-debug-toolbar>=4.2.0
+
+# For data import/export
+pandas>=2.1.0
+openpyxl>=3.1.2

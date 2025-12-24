@@ -1,0 +1,261 @@
+{
+  "Class-6": {
+    "Unit 1: Number System": {
+      "Chapters": [
+        "NUMBER PLAY",
+        "PRIME TIME",
+        "Fractions",
+        "THE OTHER SIDE OF ZERO",
+        "PATTERNS IN MATHEMATICS",
+        "Decimals",
+        "Ratio and Proportion"
+
+      ]
+    },
+    "Unit 2: Algebra": {
+      "Chapters": [
+        "Algebra"
+      ]
+    },
+    "Unit 3: Geometry": {
+      "Chapters": [
+        "Lines and Angles",
+        "Playing with Constructions",
+        "SYMMETRY"
+      ]
+    },
+    "Unit 4: Mensuration": {
+      "Chapters": [
+        "PERIMETER AND AREA"
+      ]
+    },
+    "Unit 5: Data Handling": {
+      "Chapters": [
+        "Data Handling and Presentation"
+      ]
+    }
+  },
+  "Class-7": {
+    "Unit 1: Number Sense and Arithmetic Expressions": {
+      "Chapters": [
+        "Large Numbers Around Us",
+        "Arithmetic Expressions"
+      ]
+    },
+    "Unit 2: Decimals & Algebraic Expressions": {
+      "Chapters": [
+        "A Peek Beyond the Point",
+        "Expressions Using Letter‑Numbers"
+      ]
+    },
+    "Unit 3: Geometry – Lines & Triangles": {
+      "Chapters": [
+        "Parallel and Intersecting Lines",
+        "A Tale of Three Intersecting Lines"
+      ]
+    },
+    "Unit 4: Number Play & Fractions": {
+      "Chapters": [
+        "Number Play",
+        "Working with Fractions"
+      ]
+    }
+  },
+  "Class-8": {
+    "Unit 1: Number System and Algebra": {
+      "Chapters": [
+        "Rational Numbers",
+        "Linear Equations in One Variable",
+        "Algebraic Expressions and Identities",
+        "Factorization"
+      ]
+    },
+    "Unit 2: Geometry": {
+      "Chapters": [
+        "Understanding Quadrilaterals",
+        "Mensuration"
+      ]
+    },
+    "Unit 3: Data Handling and Graphs": {
+      "Chapters": [
+        "Data Handling",
+        "Introduction to Graphs"
+      ]
+    },
+    "Unit 4: Squares and Cubes": {
+      "Chapters": [
+        "Squares and Square Roots",
+        "Cubes and Cube Roots"
+      ]
+    },
+    "Unit 5: Exponents and Powers, Comparing Quantities, and Proportions": {
+      "Chapters": [
+        "Comparing Quantities",
+        "Exponents and Powers",
+        "Direct and Inverse Proportions"
+      ]
+    }
+  },
+  "Class-9": {
+    "Unit 1: Number System": {
+      "Chapters": [
+        "Number System"
+      ]
+    },
+    "Unit 2: Algebra": {
+      "Chapters": [
+        "Polynomials",
+        "Linear Equations in Two Variables"
+      ]
+    },
+    "Unit 3: Coordinate Geometry": {
+      "Chapters": [
+        "Coordinate Geometry"
+      ]
+    },
+    "Unit 4: Geometry": {
+      "Chapters": [
+        "Introduction To Euclid's Geometry",
+        "Lines and Angles",
+        "Triangles",
+        "Quadrilaterals",
+        "Circles"
+      ]
+    },
+    "Unit 5: Mensuration": {
+      "Chapters": [
+        "Areas (Heron's Formula)",
+        "Surface Areas and Volumes"
+      ]
+    },
+    "Unit 6: Statistics": {
+      "Chapters": [
+        "Statistics"
+      ]
+    }
+  },
+  "Class-10": {
+    "Unit 1: Number Systems": {
+      "Chapters": [
+        "Real Numbers"
+      ]
+    },
+    "Unit 2: Algebra": {
+      "Chapters": [
+        "Polynomials",
+        "Linear Equations in Two Variables",
+        "Quadratic Equation",
+        "Arithmetic Progression"
+      ]
+    },
+    "Unit 3: Coordinate Geometry": {
+      "Chapters": [
+        "Coordinate Geometry"
+      ]
+    },
+    "Unit 4: Trigonometry": {
+      "Chapters": [
+        "Introduction to Trigonometry",
+        "Application of Trigonometry"
+      ]
+    },
+    "Unit 5: Geometry": {
+      "Chapters": [
+        "Triangles",
+        "Circles"
+      ]
+    },
+    "Unit 6: Mensuration": {
+      "Chapters": [
+        "Areas Related to Circles",
+        "Surface Areas and Volumes"
+      ]
+    },
+    "Unit 7: Statistics": {
+      "Chapters": [
+        "Statistics",
+        "Probability"
+      ]
+    }
+  },
+  "Class-11": {
+    "Unit 1: Sets and Functions": {
+      "Chapters": [
+        "Sets",
+        "Relations and Functions",
+        "Trigonometric Functions"
+      ]
+    },
+    "Unit 2: Algebra": {
+      "Chapters": [
+        "Complex Numbers and Quadratic Equations",
+        "Linear Inequalities",
+        "Permutations and Combinations",
+        "Binomial Theorem",
+        "Sequence and Series"
+      ]
+    },
+    "Unit 3: Coordinate Geometry": {
+      "Chapters": [
+        "Straight Lines",
+        "Conic Sections",
+        "Introduction to Three-dimensional Geometry"
+      ]
+    },
+    "Unit 4: Calculus": {
+      "Chapters": [
+        "Limits and Derivatives"
+      ]
+    },
+    "Unit 5: Statistics and Probability": {
+      "Chapters": [
+        "Statistics",
+        "Probability"
+      ]
+    }
+  },
+  "Class-12": {
+    "Unit 1: Relations and Functions": {
+      "Chapters": [
+        "Relations and Functions",
+        "Inverse Trigonometric Functions"
+      ]
+    },
+    "Unit 2: Algebra": {
+      "Chapters": [
+        "Matrices",
+        "Determinants"
+      ]
+    },
+    "Unit 3: Calculus": {
+      "Chapters": [
+        "Continuity and Differentiability",
+        "Applications of Derivatives",
+        "Integrals",
+        "Applications of Integrals",
+        "Differential Equations"
+      ]
+    },
+    "Unit 4: Vectors and Three-dimensional Geometry": {
+      "Chapters": [
+        "Vector Algebra",
+        "Three Dimensional Geometry"
+      ]
+    },
+    "Unit 5: Linear Programming": {
+      "Chapters": [
+        "Linear Programming"
+      ]
+    },
+    "Unit 6: Probability": {
+      "Chapters": [
+        "Probability"
+      ]
+    }
+  }
+}
+
+
+
+
+
